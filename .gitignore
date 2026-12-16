@@ -1,0 +1,17 @@
+# Variables de entorno y credenciales
+.env
+*.env.local
+
+# Python / entornos virtuales
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Archivos temporales de sistema operativo e IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
